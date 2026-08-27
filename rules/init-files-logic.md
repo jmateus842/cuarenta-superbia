@@ -1,0 +1,1 @@
+rule: Analyze the files given and make a report of the steps to complete this and the lisst of files that you likely should look at to answer correctly
