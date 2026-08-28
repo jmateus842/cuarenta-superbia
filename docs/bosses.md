@@ -42,18 +42,18 @@ Un boss que hace las dos cosas es un boss de ante 8.
 
 ## La tabla
 
-Base: el jugador saca **9.33** puntos por partida, el rival **12.56**.
+Base: el jugador saca **9.32** puntos por partida, el rival **12.55**.
 
 | # | boss | mods | pts jugador | vs base | pts rival | tipo |
 |---|---|---|---|---|---|---|
-| 1 | **La Mesa Corta** | `escaleraMax: 1` | 8.37 | -10% | 12.41 | puntos, suave |
+| 1 | **La Mesa Corta** | `escaleraMax: 1` | 8.42 | -10% | 12.47 | puntos, suave |
 | 2 | **El Que No Limpia** | `limpiaPoints: 0` | 7.40 | -21% | 9.38 | puntos |
-| 3 | **El Sordo** | `caidaPoints: 1` | 7.35 | -21% | 9.40 | puntos |
+| 3 | **El Sordo** | `caidaPoints: 1` | 7.36 | -21% | 9.40 | puntos |
 | 4 | **El Tacano** | `cartasFloor: 26` | 6.58 | -29% | 10.17 | puntos |
 | 5 | **El Que No Cuenta** | `cartasOff: true` | 6.22 | -33% | 9.86 | puntos |
-| 6 | **La Mesa Muerta** | `escaleraMax: 0` | 6.17 | -34% | **19.55** | los dos |
-| 7 | **El Rencoroso** | `forceDouble: [false,true]` | 9.29 | -1% | **19.69** | reloj puro |
-| 8 | **El Ultimo** | `escaleraMax: 0, cartasFloor: 26` | 3.39 | **-64%** | 14.81 | los dos |
+| 6 | **La Mesa Muerta** | `escaleraMax: 0` | 6.10 | -35% | **19.66** | los dos |
+| 7 | **El Rencoroso** | `forceDouble: [false,true]` | 9.28 | -0% | **19.69** | reloj puro |
+| 8 | **El Ultimo** | `escaleraMax: 0, cartasFloor: 26` | 3.39 | **-64%** | 14.90 | los dos |
 
 ### Notas por boss
 
@@ -71,7 +71,7 @@ de 3.1, o sea que ya casi lo apagaste. Si querés que se sientan distintos,
 subí el 4 a un piso de 22 y medí de nuevo.
 
 **6. La Mesa Muerta.** Sin escaleras la mesa se tapona y las limpias caen a
-cero solas. No lo diseñe asi, salio de la cascada. El rival sube a 19.55, que
+cero solas. No lo diseñe asi, salio de la cascada. El rival sube a 19.66, que
 es casi todo ventaja posicional amplificada.
 
 **7. El Rencoroso.** El unico boss de reloj puro. Te deja los puntos intactos
@@ -85,7 +85,7 @@ justo lo que tiene que ser un ante 8.
 
 ## El umbral de derrota
 
-El rival anota 12.56 por partida de base y 19.7 con El Rencoroso. Un umbral
+El rival anota 12.55 por partida de base y 19.7 con El Rencoroso. Un umbral
 de derrota alrededor de **20** casi nunca dispara sin boss y dispara seguido
 con boss. Ese es el rango a tunear.
 

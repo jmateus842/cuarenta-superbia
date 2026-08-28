@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "lib": ["es2023"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "noEmit": true,
+
+    // El codigo importa './types.ts' con extension, que es lo que necesita
+    // node para correr TypeScript sin build.
+    "allowImportingTsExtensions": true,
+
+    // El que importa de verdad: prohibe enum, namespace y propiedades de
+    // parametro. O sea, garantiza que todo lo que escribamos siga corriendo
+    // bajo el type stripping de node, que borra tipos y no transforma nada.
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true
+
+    // A proposito NO se activa noUnusedParameters: deal recibe mods y no lo
+    // usa (rules.ts:66), y rules.ts no se toca.
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}

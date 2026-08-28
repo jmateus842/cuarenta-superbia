@@ -28,6 +28,12 @@ Antes de decir que terminaste, corre `npm test` y pegame la salida.
 
 ```
 npm test        # 15 tests, todos deben pasar
+npm run typecheck  # tsc --noEmit
+```
+
+Ya cableados en `package.json`:
+
+```
 npm run sim     # frecuencias sobre 10k partidas
 npm run analyze # distribuciones: brecha, reloj, cambios de lider
 npm run bosses  # efecto medido de cada modificador de boss
@@ -97,15 +103,15 @@ Con dos policies greedy, por partida:
 
 | evento | frecuencia | % de los puntos |
 |---|---|---|
-| escalera | 4.44 (6.63 cartas extra) | 0%, no da puntos |
-| caida | 5.13 | 47% |
-| limpia | 2.56 | 23% |
+| escalera | 4.47 (6.67 cartas extra) | 0%, no da puntos |
+| caida | 5.10 | 47% |
+| limpia | 2.59 | 24% |
 | cartas | 1 por jugador | 27% |
 | ronda | 0.31 | 3% |
 | caida doblada | 0.04 | casi nunca aparece |
 
-Turnos por partida: siempre 40. Turnos por juego a 40 puntos: 132 de media,
-sd 31.
+Turnos por partida: siempre 40. Turnos por juego a 40 puntos: 130 de media,
+sd 32.
 
 Si cambias una regla, vuelve a correr `npm run sim` y actualiza esta tabla.
 
@@ -132,10 +138,16 @@ te los pido.
 
 - Comentarios y nombres de variables en espanol, ortografia completa.
 - Sin em-dash.
-- Sin dependencias nuevas sin preguntar. El proyecto corre con node pelado
-  y quiero que siga asi.
+- Sin dependencias nuevas sin preguntar. En runtime el proyecto corre con
+  node pelado y quiero que siga asi: cero dependencias de ejecucion, node
+  corre los `.ts` sin build. En dev hay dos, y son solo para tipos:
+  `typescript` y `@types/node`.
 - Funciones puras donde se pueda. El arbitro no tiene estado escondido.
-- Nada de UI todavia. Si te pido una pantalla, preguntame si estoy seguro.
+- La UI esta permitida y va en una capa aparte del motor. `src/` sigue puro
+  y sin dependencias de ejecucion; la UI lo importa tal cual, no lo toca.
+  El juego de navegador es el sitio Astro (mateusgaribaldi.com): una isla
+  Svelte que consume `Event[]` y lo anima. Todo estatico, sin backend ni
+  cookies.
 
 ## Al cerrar una sesion
 

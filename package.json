@@ -1,0 +1,21 @@
+{
+  "name": "cuarenta-logic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Motor de Cuarenta 1v1 y capa roguelike encima",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc --noEmit",
+    "sim": "node src/sim.ts",
+    "analyze": "node src/analyze.ts",
+    "bosses": "node src/bosses.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.9.3"
+  }
+}
